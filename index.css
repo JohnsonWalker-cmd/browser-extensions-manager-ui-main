@@ -1,4 +1,9 @@
 :root {
+  --radius-pill: 9999px;
+  --radius-sm: 8px;
+}
+
+:root {
   /* Neutral */
   --neutral-900: hsl(227, 75%, 14%);
   --neutral-800: hsl(226, 25%, 17%);
@@ -81,7 +86,7 @@ body.light-theme .custom-switch .slider {
   justify-content: space-between;
   margin: 1rem;
   padding: 0.5rem;
-  border-radius: 8px;
+  border-radius: var(--radius-sm);
 }
 
 .brand-logo img,
@@ -97,7 +102,7 @@ body.light-theme .custom-switch .slider {
   align-items: center;
   justify-content: center;
   padding: 10px;
-  border-radius: 8px;
+  border-radius: var(--radius-sm);
   cursor: pointer;
 }
 
@@ -118,7 +123,7 @@ body.light-theme .custom-switch .slider {
   color: var(--neutral-0);
   padding: 6px 12px;
   font-weight: 400;
-  border-radius: 9999px;
+  border-radius: var(--radius-pill);
   text-align: center;
   cursor: pointer;
 }
@@ -207,7 +212,7 @@ body.light-theme .custom-switch .slider {
 .remove_btn {
   background-color: var(--neutral-700);
   border: 1px solid var(--neutral-300);
-  border-radius: 9999px;
+  border-radius: var(--radius-pill);
   padding: 6px 10px;
   color: var(--neutral-100);
   font-size: 16px;
